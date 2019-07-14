@@ -1,6 +1,3 @@
-DoytoQuery使用手册
----
-
 ## 根据后缀及注解生成where语句
 - Not("!=")
 - NotLike("NOT LIKE")
