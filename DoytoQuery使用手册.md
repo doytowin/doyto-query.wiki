@@ -48,6 +48,8 @@ e.g.  idNot -> id != ?
 
 ## userId注入
 
+## [Associative Service Template](https://github.com/f0rb/doyto-query/wiki/Associative-Service-Template)
+
     
 
 
