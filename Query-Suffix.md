@@ -1,0 +1,17 @@
+## Query suffix
+- Not("!=")
+- NotLike("NOT LIKE")
+- Start("LIKE")
+- Like("LIKE")
+- NotIn("NOT IN")
+- In("IN")
+- NotNull("IS NOT NULL")
+- Null("IS NULL")
+- Gt(">")
+- Ge(">=")
+- Lt("<")
+- Le("<=")
+- NONE("=")
+- @SubQuery
+- @NestedQuery
+- @QueryField
