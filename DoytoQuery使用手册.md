@@ -1,4 +1,4 @@
-## 根据后缀及注解生成where语句
+## 根据后缀及注解生成WHERE语句
 - Not("!=")
 - NotLike("NOT LIKE")
 - Start("LIKE")
