@@ -11,7 +11,5 @@
 - Ge(">=")
 - Lt("<")
 - Le("<=")
-- NONE("=")
-- @SubQuery
-- @NestedQuery
-- @QueryField
+- Eq("=")
+- ("=")
