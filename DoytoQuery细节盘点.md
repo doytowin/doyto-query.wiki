@@ -3,6 +3,8 @@
 
 - Boolean vs boolean
 
+Null/NotNull的字段类型限定为boolean
+
 取值\类型 | Boolean | boolean
 ---|---|---
 null | 忽略该字段 | -
