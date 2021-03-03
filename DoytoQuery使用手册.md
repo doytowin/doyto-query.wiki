@@ -12,7 +12,7 @@
 - Lt("<")
 - Le("<=")
 - NONE("=")
-- @SubQuery
+- Eq("=")
 - @NestedQuery
 - @QueryField
 
@@ -39,8 +39,6 @@ e.g.  idNot -> id != ?
 ## EntityAspect切面扩展
 
 ## Join/GroupBy查询
-
-## Validation
 
 ## 数据库方言扩展
 
