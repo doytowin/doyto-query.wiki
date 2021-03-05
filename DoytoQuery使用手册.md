@@ -1,36 +1,8 @@
-## 根据后缀及注解生成WHERE语句
-- Not("!=")
-- NotLike("NOT LIKE")
-- Start("LIKE")
-- Like("LIKE")
-- NotIn("NOT IN")
-- In("IN")
-- NotNull("IS NOT NULL")
-- Null("IS NULL")
-- Gt(">")
-- Ge(">=")
-- Lt("<")
-- Le("<=")
-- NONE("=")
-- Eq("=")
-- @NestedQuery
-- @QueryField
+## 根据后缀生成过滤条件
 
-e.g.  idNot -> id != ?
+## 根据注解生成过滤条件
 
 ## 单表增删查改
-- get(ID)
-- fetch(ID)
-- query(Query)
-- count(Query)
-- page(Query)
-- batchInsert(List<Entity>)
-- create(Entity)
-- update(Entity)
-- patch(Entity)
-- patch(Entity, Query)
-- delete(ID)
-- delete(Query)
 
 ## 分表增删查改
 
@@ -46,7 +18,7 @@ e.g.  idNot -> id != ?
 
 ## userId注入
 
-## [Associative Service Template](https://github.com/f0rb/doyto-query/wiki/Associative-Service-Template)
+## [中间表操作](https://github.com/f0rb/doyto-query/wiki/Associative-Service-Template)
 
     
 
