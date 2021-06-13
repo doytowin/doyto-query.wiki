@@ -1,11 +1,17 @@
 DoytoQuery -- A Java implementation for the 2nd generation ORM Framework
 ---
+[![License](https://img.shields.io/:license-apache-brightgreen.svg)](https://www.apache.org/licenses/LICENSE-2.0.html)
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/win.doyto/doyto-query/badge.svg)](https://maven-badges.herokuapp.com/maven-central/win.doyto/doyto-query/)
+[![Sonar Stats](https://sonarcloud.io/api/project_badges/measure?project=win.doyto%3Adoyto-query&metric=alert_status)](https://sonarcloud.io/dashboard?id=win.doyto%3Adoyto-query)
+[![Code Lines](https://sonarcloud.io/api/project_badges/measure?project=win.doyto%3Adoyto-query&metric=ncloc)](https://sonarcloud.io/component_measures?id=win.doyto%3Adoyto-query&metric=ncloc)
+[![Coverage Status](https://sonarcloud.io/api/project_badges/measure?project=win.doyto%3Adoyto-query&metric=coverage)](https://sonarcloud.io/component_measures?id=win.doyto%3Adoyto-query&metric=coverage)
 
-### Concepts about the 2nd generation ORM Framework
+
+## Concepts about the 2nd generation ORM Framework
 
 **Mapping SQL statements to objects for database access operations**
 
-### Features
+## Features
 - Data access layer
   - CRUD interface `DataAccess` 
   - Dialect extension
@@ -28,7 +34,7 @@ DoytoQuery -- A Java implementation for the 2nd generation ORM Framework
   - Request/Entity/Response transition
   - Group validation
 
-### Related resources
+## Related resources
 
 - Github
   - [https://github.com/f0rb/doyto-query]()
@@ -37,10 +43,9 @@ DoytoQuery -- A Java implementation for the 2nd generation ORM Framework
 
 - Projects
   - [Demo](https://github.com/f0rb/doyto-query-demo)
-  - [Idea pluin]([https://github.com/doytowin/doyto-query-intellij-plugin) todo
+  - [Idea plugin](https://github.com/doytowin/doyto-query-intellij-plugin)
   - [I18n management service](https://github.com/f0rb/doyto-service-i18n)
   - [Code generator service](https://gitee.com/doyto/doyto-service-generator)
 
 - Documentation
   -  [https://query.doyto.win/]()
-  
