@@ -1,5 +1,4 @@
 
----
 集成测试的编写
 
 jar包依赖
@@ -32,3 +31,6 @@ JsonResponseAdvice替代
 
 ---
 PageList响应式改造
+
+---
+webtestclient log response body
