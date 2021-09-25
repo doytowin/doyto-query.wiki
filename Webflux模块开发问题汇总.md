@@ -38,6 +38,8 @@ abstract class DemoApplicationTest {
 ---
 ### JsonResponseAdvice替代
 
+https://stackoverflow.com/questions/48705172/webflux-doesnt-support-responsebodyadvice-yet
+
 ---
 ### PageList响应式改造
 
@@ -50,8 +52,6 @@ abstract class DemoApplicationTest {
                 .map(t -> new PageList<>(t.getT1(), t.getT2()));
     }
 ```
----
-webtestclient log response bodysonResponseAdvice替代
 
 ---
 PageList响应式改造
@@ -66,14 +66,18 @@ PageList响应式改造
     }
 ```
 ---
-webtestclient log response body
+WebTestClient log response body
 
 
 ***
 @Transactional
 
 
+***
+缓存使用
 
+***
+EntityAspect
 
 
 ***
