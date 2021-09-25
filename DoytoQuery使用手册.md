@@ -18,7 +18,7 @@
 
 ## userId注入
 
-## [中间表操作](https://github.com/f0rb/doyto-query/wiki/Associative-Service-Template)
+## 中间表操作
 
     
 
