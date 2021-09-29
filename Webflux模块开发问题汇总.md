@@ -54,18 +54,6 @@ https://stackoverflow.com/questions/48705172/webflux-doesnt-support-responsebody
 ```
 
 ---
-PageList响应式改造
-
-```java
-    default <V> Mono<PageList<V>> page(Q query, Function<E, V> transfer) {
-        query.forcePaging();
-        return query(query, transfer)
-                .collectList()
-                .zipWith(count(query))
-                .map(t -> new PageList<>(t.getT1(), t.getT2()));
-    }
-```
----
 WebTestClient log response body
 
 
@@ -75,6 +63,7 @@ WebTestClient log response body
 
 ***
 缓存使用
+
 
 ***
 EntityAspect
