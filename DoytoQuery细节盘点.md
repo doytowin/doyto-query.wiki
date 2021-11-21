@@ -6,10 +6,10 @@
 Null/NotNull的字段类型限定为boolean
 
 取值\类型 | Boolean | boolean
----|---|---
+---| ----- | -----
 null | 忽略该字段 | -
-true | 生成 field = ?<br>参数为true | 忽略该字段
-false | 生成 field = ?<br>参数为false | 根据后缀或注解生成SQL<br>参数为空
+true | 生成 field = ?<br>参数为true | 根据后缀或注解生成SQL<br>参数为空
+false | 生成 field = ?<br>参数为false | 忽略该字段
 
 - Collection
 
