@@ -9,6 +9,16 @@
 | doyto-query-mongodb +
 0.3.0
 
+|Paging
+|✅
+|✅
+|✅
+
+|Sort
+|✅
+|✅
+|✅
+
 4+|suffix
 
 |Eq
