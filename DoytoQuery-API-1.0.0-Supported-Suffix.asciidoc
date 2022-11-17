@@ -1,0 +1,42 @@
+[%header,cols=4*]
+|===
+| Module
+| doyto-query-memory +
+1.0.0
+| doyto-query-jdbc +
+1.0.0
+| doyto-query-mongodb +
+1.0.0
+|Paging |✅ |✅ |✅
+|Sorting |✅ |✅ |✅
+4+|Suffix
+|Eq |✅ |✅ |✅
+|Not |✅|✅|✅
+|Like |✅ |✅ |✅
+|NotLike |✅ |✅ |✅
+|Start |✅ |✅ |✅
+|NotStart |❌ |❌ |❌
+|End |❌ |❌ |❌
+|NotEnd |❌ |❌ |❌
+|Contain |❌ |✅  |✅
+|Null |✅ |✅ |✅
+|NotNull |✅ |✅ |✅
+|In |✅ |✅ |✅
+|NotIn |✅ |✅ |✅
+|Le |✅ |✅ |✅
+|Lt |✅ |✅ |✅
+|Ge |✅ |✅ |✅
+|Gt |✅ |✅ |✅
+|Near |❌ |❌ |✅
+|NearSphere |❌ |❌ |✅
+|Center |❌ |❌ |✅
+|CenterSphere |❌ |❌ |✅
+|Box |❌ |❌ |✅
+|Py(Polygon) |❌ |❌ |✅
+|Within |❌ |❌ |✅
+|IntX(Intersects) |❌ |❌ |✅
+4+|AssociationService
+|AssociationService |❌ |✅ |✅
+4+|DataAccess
+|DataAccess |❌ |✅ |✅
+|=== 
