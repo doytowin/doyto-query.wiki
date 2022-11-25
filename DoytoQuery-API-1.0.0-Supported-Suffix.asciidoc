@@ -12,9 +12,9 @@
 4+|Suffix
 |Eq |✅ |✅ |✅
 |Not |✅|✅|✅
-|Like |✅ |✅ |✅
-|NotLike |✅ |✅ |✅
-|Start |✅ |✅ |✅
+|Like |✅ |✅ |❌
+|NotLike |✅ |✅ |❌
+|Start |✅ |✅ |❌
 |NotStart |❌ |❌ |❌
 |End |❌ |❌ |❌
 |NotEnd |❌ |❌ |❌
