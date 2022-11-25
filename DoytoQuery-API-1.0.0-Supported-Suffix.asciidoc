@@ -14,9 +14,9 @@
 |Not |✅|✅|✅
 |Like |✅ |✅ |❌
 |NotLike |✅ |✅ |❌
-|Start |✅ |✅ |❌
+|Start |✅ |✅ |✅
 |NotStart |❌ |❌ |❌
-|End |❌ |✅ |❌
+|End |❌ |✅ |✅
 |NotEnd |❌ |❌ |❌
 |Contain |❌ |✅  |✅
 |Null |✅ |✅ |✅
