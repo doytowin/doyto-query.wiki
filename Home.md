@@ -12,16 +12,15 @@ DoytoQuery -- A Java implementation for the 2nd generation ORM Framework
 **Mapping SQL statements to objects for database access operations**
 
 ## Features
-- Data access layer
-  - CRUD interface `DataAccess` 
-  - Dialect extension
-  - Mock implementation for `DataAccess`
+- Data Access Layer
+  - DataAccess 
   - Associative Service
-  - Join/GroupBy Query
-  
-- Service layer
+  - Aggregate Client
+  - Dialect
+
+- Service Layer
   - CRUD methods
-  - Second level cache
+  - Second-level cache
   - UserId 
   - EntityAspect extension
   
@@ -34,18 +33,3 @@ DoytoQuery -- A Java implementation for the 2nd generation ORM Framework
   - Request/Entity/Response transition
   - Group validation
 
-## Related resources
-
-- Github
-  - [https://github.com/f0rb/doyto-query]()
-  - [https://github.com/f0rb/doyto-query-web]()
-  - [https://github.com/doytowin/doyto-query-dialect]()
-
-- Projects
-  - [Demo](https://github.com/f0rb/doyto-query-demo)
-  - [Idea plugin](https://github.com/doytowin/doyto-query-intellij-plugin)
-  - [I18n management service](https://github.com/f0rb/doyto-service-i18n)
-  - [Code generator service](https://gitee.com/doyto/doyto-service-generator)
-
-- Documentation
-  -  [https://query.doyto.win/]()
